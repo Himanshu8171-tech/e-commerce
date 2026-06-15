@@ -1,0 +1,192 @@
+.page {
+  min-height: 100vh;
+  background: #f7f8fa;
+}
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(135deg, #131921 0%, #232f3e 100%);
+  color: white;
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+}
+
+.heroTag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #ff9900;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.heroHighlight {
+  color: #ff9900;
+}
+
+.heroSub {
+  color: #a0aec0;
+  margin-bottom: 1.8rem;
+  font-size: 1rem;
+}
+
+.searchForm {
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.searchInput {
+  flex: 1;
+  padding: 13px 18px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.searchBtn {
+  background: #ff9900;
+  color: #131921;
+  border: none;
+  padding: 13px 28px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.searchBtn:hover {
+  background: #e88a00;
+}
+
+/* ── CONTAINER ── */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* ── CATEGORY BUTTONS ── */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+}
+
+.catBtn {
+  background: white;
+  border: 1px solid #e2e8f0;
+  color: #4a5568;
+  padding: 7px 18px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.catBtn:hover {
+  border-color: #ff9900;
+  color: #c45500;
+}
+
+.catBtn.active {
+  background: #ff9900;
+  border-color: #ff9900;
+  color: #131921;
+  font-weight: 600;
+}
+
+/* ── SECTIONS ── */
+.section {
+  margin-bottom: 3rem;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid #ff9900;
+}
+
+.sectionTitle {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #131921;
+  margin: 0;
+}
+
+.viewAllBtn {
+  background: transparent;
+  border: 1px solid #ff9900;
+  color: #c45500;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.viewAllBtn:hover {
+  background: #ff9900;
+  color: #131921;
+}
+
+/* ── PRODUCT GRID ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ── SEARCH RESULTS ── */
+.searchResultHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.searchResultTitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin: 0;
+}
+
+.clearBtn {
+  background: #fee2e2;
+  border: none;
+  color: #dc2626;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clearBtn:hover {
+  background: #fecaca;
+}
+
+/* ── STATES ── */
+.loading,
+.empty {
+  text-align: center;
+  padding: 4rem;
+  color: #718096;
+  font-size: 1.1rem;
+}

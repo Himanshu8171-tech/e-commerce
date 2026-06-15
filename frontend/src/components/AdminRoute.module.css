@@ -1,0 +1,47 @@
+.denied {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  background: #f3f4f6;
+}
+
+.icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.denied h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 0.5rem;
+}
+
+.denied p {
+  color: #4a5568;
+  font-size: 1rem;
+}
+
+.sub {
+  color: #718096 !important;
+  font-size: 0.88rem !important;
+  margin-top: 0.3rem;
+}
+
+.homeBtn {
+  margin-top: 1.5rem;
+  background: #ff9900;
+  color: #131921;
+  padding: 10px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: inline-block;
+  transition: background 0.2s;
+}
+
+.homeBtn:hover { background: #e88a00; }
